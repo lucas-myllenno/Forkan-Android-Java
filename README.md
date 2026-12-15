@@ -1,34 +1,28 @@
-# Forkan (App Android)
+# Forkan
 
-* O Forkan é um jogo da forca onde o jogador escolhe um tema para tentar descobrir a palavra sorteada em um tempo estimado, 
-somando pontos que podem ser vistos no painel de recordes por categorias.
-* Android 4.2.2
-* Play Store: https://play.google.com/store/apps/details?id=com.myllenno.lucas.forkanedu
+Jogo da forca para Android. O jogador escolhe uma categoria, tenta descobrir uma palavra dentro do tempo disponível e acumula pontos que podem ser consultados no painel de recordes.
 
-# Importante
+- Linguagem: Java;
+- Plataforma: Android;
+- Versão antiga: Android 4.2.2;
+- ID do aplicativo: `com.myllenno.lucas.forkanedu`;
+- Play Store: https://play.google.com/store/apps/details?id=com.myllenno.lucas.forkanedu.
 
-* Essa versão do Forkan é offline, portanto utiliza arquivos de texto com as palavras do jogo. A versão para banco de dados se encontra
-aqui: https://github.com/lucasmlima08/Forkan-Remoto.
+Esta versão é offline e obtém as palavras de arquivos de texto armazenados no projeto.
 
-# Imagens
+## Executando o projeto
 
-> Tela de menu:
+1. Abra o projeto no Android Studio.
+2. Aguarde a sincronização do Gradle.
+3. Execute em um aparelho ou emulador Android.
 
-<img src="https://github.com/lucasmlima08/Forkanedu/blob/master/img_menu.png" width="200" />
+Para uma versão que utiliza servidor e banco de dados, consulte o projeto [Forkan-Database-Android-Java](../Forkan-Database-Android-Java).
 
-> Tela de escolha de categorias:
+## Imagens
 
-<img src="https://github.com/lucasmlima08/Forkanedu/blob/master/img_categorias.png" width="200" />
-
-> Tela do jogo:
-
-<img src="https://github.com/lucasmlima08/Forkanedu/blob/master/img_jogo.png" width="200" />
-<img src="https://github.com/lucasmlima08/Forkanedu/blob/master/img_jogo2.png" width="200" />
-
-> Acertou:
-
-<img src="https://github.com/lucasmlima08/Forkanedu/blob/master/img_acertou.png" width="200" />
-
-> Errou:
-
-<img src="https://github.com/lucasmlima08/Forkanedu/blob/master/img_errou.png" width="200" />
+<img src="img_menu.png" width="200" />
+<img src="img_categorias.png" width="200" />
+<img src="img_jogo.png" width="200" />
+<img src="img_jogo2.png" width="200" />
+<img src="img_acertou.png" width="200" />
+<img src="img_errou.png" width="200" />
